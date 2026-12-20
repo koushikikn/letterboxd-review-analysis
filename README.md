@@ -11,7 +11,7 @@ I ran this study to see what the consensus amongst the Letterboxd user base is.
 
 ## RESULTS
 
-*NOTE: Likes were normalized relative to each movie's top review so blockbusters wouldn't skew the data.*
+*NOTE: Likes were normalized relative to each movie's average review so blockbusters wouldn't skew the data.*
 | Group | Review Count | Median Relative Likes | Mean Relative Likes |
 | :--- | :---: | :---: | :---: |
 | **one-liner** (`1–15`) | 40,941 | 0.727794 | 0.914266 |
