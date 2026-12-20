@@ -1,17 +1,18 @@
 # Do letterboxd one-liners outperform longer reviews?
 *p.s. i love movies*
 
-## TLDR
+## TL;DR
 No significant difference in likes between one-liners and long paragraph reviews. However, one-liners account for about 48% of top surfacing reviews, which creates the illusion that witty jokes perform better per post.
-In fact, reviews in the medium (<= 150>) range seem to rank most liked of all.
+In fact, reviews in the medium (51 - 150) range seem to rank most liked of all.
 
 ## WHY THIS PROJECT?
 As a letterboxd one liner reviewer, it's always irked me when i see online forums diss such reviews. While I get that one liners can often seem too cryptic to properly describe the movie, this sort of humour creates a sense of approachability & camaraderie that social media is for. Similarly, longer reviews provide a deep analysis into the plot and pacing of a movie, which are just as crucial to the film space. 
-So, I did this project to study what the consensus amongst the Letterboxd user base is.
+I ran this study to see what the consensus amongst the Letterboxd user base is.
 
 ## RESULTS
 
-| Group | Review Count | Median | Mean |
+*NOTE: Likes were normalized relative to each movie's top review so blockbusters wouldn't skew the data.*
+| Group | Review Count | Median Relative Likes | Mean Relative Likes |
 | :--- | :---: | :---: | :---: |
 | **one-liner** (`1–15`) | 40,941 | 0.727794 | 0.914266 |
 | **short** (`16–50`) | 26,443 | 0.737705 | 0.948590 |
