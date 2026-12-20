@@ -28,6 +28,8 @@ P-value (one-liner vs paragraph): 0.37127
 
 ![Median Relative Likes by Review Length](letterboxd-bar.png)
 
+The visual flatness in the chart confirms that both the reviews are rewarded almost the same.
+
 ## LIMITATIONS
 - **Survivorship / Selection Bias:** The dataset used here (pkchwy/letterboxd-all-movie-data) stores up to 10 popular reviews per movie rather than all, so this measures engagement among already famous reviews. 
 - **Unobserved factors:** Reviewer follow counts and time elapsed since the movie came out weren't available in this dataset.
